@@ -1,11 +1,11 @@
 {
-  "version": "2.18.0",
-  "versionCode": 16,
-  "releaseTag": "v2.18.0",
-  "publishedAt": "2026-12-07T09:59:26.335Z",
+  "version": "2.19.0",
+  "versionCode": 17,
+  "releaseTag": "v2.19.0",
+  "publishedAt": "2026-12-07T11:26:26.458Z",
   "minSupportedVersion": "2.14.0",
   "releaseNotes": [
-    "Latest Tewton update (v2.18.0): Deep multi-page Handwritten Notebooks, natural 11-language animated videos, and faster offline sync."
+    "Latest Tewton update (v2.19.0): 7-Day Full Pro Trial, instant friend rewards, faster login & live release sync."
   ],
   "downloads": {
     "androidApkUrl": "https://github.com/dreamcatc1977/tewton-downloads/releases/latest/download/Tewton-Android.apk",
