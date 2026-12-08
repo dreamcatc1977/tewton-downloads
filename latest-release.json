@@ -1,11 +1,11 @@
 {
-  "version": "2.19.0",
-  "versionCode": 17,
-  "releaseTag": "v2.19.0",
-  "publishedAt": "2026-12-07T18:42:23.136Z",
+  "version": "2.20.0",
+  "versionCode": 18,
+  "releaseTag": "v2.20.0",
+  "publishedAt": "2026-12-08T09:48:17.106Z",
   "minSupportedVersion": "2.14.0",
   "releaseNotes": [
-    "Latest Tewton update (v2.19.0): 7-Day Full Pro Trial, instant friend rewards, faster login & live release sync."
+    "Latest Tewton update (v2.20.0): stay-signed-in persistence, National Leaderboard v2, 3-day verified referral rewards & smart PYQ non-repetition."
   ],
   "downloads": {
     "androidApkUrl": "https://github.com/dreamcatc1977/tewton-downloads/releases/latest/download/Tewton-Android.apk",
