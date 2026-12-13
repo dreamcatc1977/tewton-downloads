@@ -1,11 +1,11 @@
 {
-  "version": "2.21.0",
-  "versionCode": 19,
-  "releaseTag": "v2.21.0",
-  "publishedAt": "2026-12-08T21:22:43.973Z",
+  "version": "2.25.0",
+  "versionCode": 23,
+  "releaseTag": "v2.25.0",
+  "publishedAt": "2026-12-13T02:26:02.581Z",
   "minSupportedVersion": "2.14.0",
   "releaseNotes": [
-    "Latest Tewton update (v2.21.0): stay-signed-in persistence, National Leaderboard v2, 3-day verified referral rewards & smart PYQ non-repetition."
+    "Tewton v2.25.0: Upgraded 4-track conversion landing (JEE, NEET, Boards & CETs, All-STEM), simple 3-plan pricing popup, cleaner Today & Progress hubs, dedicated searchable Tools page, and full SEO & AI discovery."
   ],
   "downloads": {
     "androidApkUrl": "https://github.com/dreamcatc1977/tewton-downloads/releases/latest/download/Tewton-Android.apk",
