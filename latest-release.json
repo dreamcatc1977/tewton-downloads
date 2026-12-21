@@ -1,11 +1,11 @@
 {
-  "version": "3.0.0",
-  "versionCode": 24,
-  "releaseTag": "v3.0.0",
-  "publishedAt": "2026-12-17T03:50:35.159Z",
+  "version": "3.1.1",
+  "versionCode": 26,
+  "releaseTag": "v3.1.1",
+  "publishedAt": "2026-12-21T19:29:07.360Z",
   "minSupportedVersion": "2.14.0",
   "releaseNotes": [
-    "Tewton v3.0.0: Complete 122/122 Canonical Master Chapters (3,981 HD NCERT/JEE/NEET diagrams + 15,837 3-language teacher voiceovers), instant Firebase CDN streaming, cross-platform PWA + native installers, and 1000x faster backend."
+    "Tewton v3.1.1: Multi-instance Cloud Firestore ledgers, instant bundled asset caching, Email/Password upgrade & ticket sync fix, live Student Directory + Bulk Auth Sync, and complete 122/122 Master Chapters."
   ],
   "downloads": {
     "androidApkUrl": "https://github.com/dreamcatc1977/tewton-downloads/releases/latest/download/Tewton-Android.apk",
