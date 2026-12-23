@@ -1,11 +1,11 @@
 {
-  "version": "3.1.2",
-  "versionCode": 27,
-  "releaseTag": "v3.1.2",
-  "publishedAt": "2026-12-21T21:17:24.292Z",
+  "version": "3.2.0",
+  "versionCode": 28,
+  "releaseTag": "v3.2.0",
+  "publishedAt": "2026-12-23T12:46:32.796Z",
   "minSupportedVersion": "2.14.0",
   "releaseNotes": [
-    "Tewton v3.1.2: Multi-instance Cloud Firestore ledgers, instant bundled asset caching, Email/Password upgrade & ticket sync fix, live Student Directory + Bulk Auth Sync, and complete 122/122 Master Chapters."
+    "Tewton v3.2.0: Multi-instance Cloud Firestore ledgers, instant bundled asset caching, Email/Password upgrade & ticket sync fix, live Student Directory + Bulk Auth Sync, and complete 122/122 Master Chapters."
   ],
   "downloads": {
     "androidApkUrl": "https://github.com/dreamcatc1977/tewton-downloads/releases/latest/download/Tewton-Android.apk",
