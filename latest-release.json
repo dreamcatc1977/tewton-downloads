@@ -1,11 +1,11 @@
 {
-  "version": "3.2.0",
-  "versionCode": 28,
-  "releaseTag": "v3.2.0",
-  "publishedAt": "2026-12-23T12:46:32.796Z",
+  "version": "3.3.0",
+  "versionCode": 29,
+  "releaseTag": "v3.3.0",
+  "publishedAt": "2026-12-25T17:46:11.501Z",
   "minSupportedVersion": "2.14.0",
   "releaseNotes": [
-    "Tewton v3.2.0: Multi-instance Cloud Firestore ledgers, instant bundled asset caching, Email/Password upgrade & ticket sync fix, live Student Directory + Bulk Auth Sync, and complete 122/122 Master Chapters."
+    "Tewton v3.3.0: Live 1:1 Voice Mentor in all 11 Indian languages, cleaner conversion-focused landing page, accurate 11-language coverage labels, and upgraded Growth Video Factory."
   ],
   "downloads": {
     "androidApkUrl": "https://github.com/dreamcatc1977/tewton-downloads/releases/latest/download/Tewton-Android.apk",
