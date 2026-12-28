@@ -1,11 +1,11 @@
 {
-  "version": "3.3.0",
-  "versionCode": 29,
-  "releaseTag": "v3.3.0",
-  "publishedAt": "2026-12-26T15:52:58.178Z",
+  "version": "3.4.0",
+  "versionCode": 30,
+  "releaseTag": "v3.4.0",
+  "publishedAt": "2026-12-28T07:01:42.315Z",
   "minSupportedVersion": "2.14.0",
   "releaseNotes": [
-    "Tewton v3.3.0: Live 1:1 Voice Mentor in all 11 Indian languages, cleaner conversion-focused landing page, accurate 11-language coverage labels, and upgraded Growth Video Factory."
+    "Tewton v3.4.0: All-STEM Complete cohort & batching upgrades, Live 1:1 Voice Mentor across 11 Indian languages, and NTA-grade CBT mocks."
   ],
   "downloads": {
     "androidApkUrl": "https://github.com/dreamcatc1977/tewton-downloads/releases/latest/download/Tewton-Android.apk",
