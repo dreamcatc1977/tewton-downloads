@@ -1,11 +1,11 @@
 {
-  "version": "3.4.0",
-  "versionCode": 30,
-  "releaseTag": "v3.4.0",
-  "publishedAt": "2026-12-28T16:04:51.746Z",
+  "version": "3.4.2",
+  "versionCode": 32,
+  "releaseTag": "v3.4.2",
+  "publishedAt": "2027-01-01T15:37:55.246Z",
   "minSupportedVersion": "2.14.0",
   "releaseNotes": [
-    "Tewton v3.4.0: All-STEM Complete cohort & batching upgrades, Live 1:1 Voice Mentor across 11 Indian languages, and NTA-grade CBT mocks."
+    "Tewton v3.4.2: All-STEM Complete cohort & batching upgrades, Live 1:1 Voice Mentor across 11 Indian languages, and NTA-grade CBT mocks."
   ],
   "downloads": {
     "androidApkUrl": "https://github.com/dreamcatc1977/tewton-downloads/releases/latest/download/Tewton-Android.apk",
